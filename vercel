@@ -1,0 +1,4 @@
+cd /home/ubuntu/trendscout-presale
+git remote add origin https://github.com/latebloomr/trendscout-presale.git
+git branch -M main
+git push -u origin main
